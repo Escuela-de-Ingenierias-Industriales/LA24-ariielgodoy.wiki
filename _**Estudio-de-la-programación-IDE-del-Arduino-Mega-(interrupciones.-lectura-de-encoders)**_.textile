@@ -1,5 +1,3 @@
-_**Estudio de la programación IDE del Arduino Mega (interrupciones. lectura de encoders)**_
-
 **---¿Que son las interrupciones?**
 Las interrupciones o “Interruption Service Routine (ISR)” son funciones que permiten a los microcontroladores poder colocar ciertas acciones como prioritarias, las cuales van a detener cualquier cosa que este haciendo el microcontrolador y realizarlo.
 
